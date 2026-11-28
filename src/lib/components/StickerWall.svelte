@@ -1,4 +1,5 @@
 <script lang="ts">
+	import HalftoneImage from '$lib/components/HalftoneImage.svelte';
 	import type { Sticker } from '$lib/site';
 
 	let { stickers, label }: { stickers: Sticker[]; label: string } = $props();
@@ -33,14 +34,23 @@
 	{#each stickers as sticker, index (sticker.name)}
 		<li class:die-cut={sticker.isDieCut} style={placeSticker(sticker, index)}>
 			<a href={sticker.url} rel="external" title={sticker.name}>
-				<img
-					src={sticker.imageURL}
-					alt={sticker.name}
-					width={sticker.width / 2}
-					height={sticker.height / 2}
-					loading="lazy"
-					decoding="async"
-				/>
+				{#if sticker.isAlbumCover || sticker.isPoster}
+					<img
+						src={sticker.imageURL}
+						alt={sticker.name}
+						width={sticker.width / 2}
+						height={sticker.height / 2}
+						loading="lazy"
+						decoding="async"
+					/>
+				{:else}
+					<HalftoneImage
+						sourceURL={sticker.imageURL}
+						alt={sticker.name}
+						width={sticker.width / 2}
+						height={sticker.height / 2}
+					/>
+				{/if}
 			</a>
 		</li>
 	{/each}
@@ -100,16 +110,16 @@
 		display: block;
 		padding: 0;
 		background: none;
+		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.35)) drop-shadow(0 6px 10px rgb(0 0 0 / 0.16));
+	}
+
+	.die-cut a {
+		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.3)) drop-shadow(0 2px 4px rgb(0 0 0 / 0.14));
 	}
 
 	img {
 		display: block;
 		width: 100%;
 		height: auto;
-		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.35)) drop-shadow(0 6px 10px rgb(0 0 0 / 0.16));
-	}
-
-	.die-cut img {
-		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.3)) drop-shadow(0 2px 4px rgb(0 0 0 / 0.14));
 	}
 </style>
