@@ -34,7 +34,7 @@
 	{#each stickers as sticker, index (sticker.name)}
 		<li class:die-cut={sticker.isDieCut} style={placeSticker(sticker, index)}>
 			<a href={sticker.url} rel="external" title={sticker.name}>
-				{#if sticker.isAlbumCover || sticker.isPoster}
+				{#if sticker.isAlbumCover || sticker.isBookCover || sticker.isPoster}
 					<img
 						src={sticker.imageURL}
 						alt={sticker.name}

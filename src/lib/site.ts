@@ -41,6 +41,7 @@ export type Sticker = {
 	height: number;
 	isDieCut?: boolean;
 	isAlbumCover?: boolean;
+	isBookCover?: boolean;
 	isPoster?: boolean;
 };
 
@@ -272,11 +273,11 @@ export const stickers: Sticker[] = [
 	{ name: 'swift', url: buildWikipediaURL('Swift (programming language)'), imageURL: '/images/stickers/swift.webp', width: 222, height: 201, isDieCut: true },
 	{ name: 'the beatles', url: buildWikipediaURL('Abbey Road'), imageURL: '/images/stickers/abbey-road.webp', width: 225, height: 225, isAlbumCover: true },
 	{ name: 'mr. robot', url: buildWikipediaURL('Mr. Robot'), imageURL: '/images/stickers/mr-robot.webp', width: 325, height: 71, isDieCut: true },
-	{ name: 'solmoe park', url: buildWikipediaURL('박솔뫼', 'ko'), imageURL: '/images/stickers/the-time-of-the-city.webp', width: 105, height: 156 },
+	{ name: 'solmoe park', url: buildWikipediaURL('박솔뫼', 'ko'), imageURL: '/images/stickers/the-time-of-the-city.webp', width: 105, height: 156, isBookCover: true },
 	{ name: 'sonic adventure', url: buildWikipediaURL('Sonic Adventure'), imageURL: '/images/stickers/sonic-adventure.webp', width: 353, height: 321, isDieCut: true },
 	{ name: 'goonamgwayeoridingstella', url: buildWikipediaURL('구남과여라이딩스텔라', 'ko'), imageURL: '/images/stickers/goonamguayeo-sun-power.webp', width: 226, height: 225, isAlbumCover: true },
 	{ name: 'stack overflow', url: buildWikipediaURL('Stack Overflow'), imageURL: '/images/stickers/stack-overflow.webp', width: 339, height: 58, isDieCut: true },
-	{ name: 'j. d. salinger', url: buildWikipediaURL('The Catcher in the Rye'), imageURL: '/images/stickers/the-catcher-in-the-rye.webp', width: 134, height: 155 },
+	{ name: 'j. d. salinger', url: buildWikipediaURL('The Catcher in the Rye'), imageURL: '/images/stickers/the-catcher-in-the-rye.webp', width: 134, height: 155, isBookCover: true },
 	{ name: 'the curse of monkey island', url: buildWikipediaURL('The Curse of Monkey Island'), imageURL: '/images/stickers/curse-of-monkey-island.webp', width: 335, height: 445, isPoster: true },
 	{ name: 'apple', url: buildWikipediaURL('Apple Inc.'), imageURL: '/images/stickers/apple.webp', width: 166, height: 200, isDieCut: true },
 	{ name: 'parasite', url: buildWikipediaURL('Parasite (2019 film)'), imageURL: '/images/stickers/parasite.webp', width: 313, height: 443, isPoster: true },
@@ -292,10 +293,10 @@ export const stickers: Sticker[] = [
 	{ name: 'i love katamari', url: buildWikipediaURL('I Love Katamari'), imageURL: '/images/stickers/i-love-katamari.webp', width: 209, height: 312, isDieCut: true },
 	{ name: 'khan academy', url: buildWikipediaURL('Khan Academy'), imageURL: '/images/stickers/khan-academy.webp', width: 341, height: 73, isDieCut: true },
 	{ name: 'burning', url: buildWikipediaURL('Burning (2018 film)'), imageURL: '/images/stickers/burning.webp', width: 313, height: 444, isPoster: true },
-	{ name: 'david vann', url: buildWikipediaURL('David Vann (writer)'), imageURL: '/images/stickers/legend-of-a-suicide.webp', width: 100, height: 156 },
+	{ name: 'david vann', url: buildWikipediaURL('David Vann (writer)'), imageURL: '/images/stickers/legend-of-a-suicide.webp', width: 100, height: 156, isBookCover: true },
 	{ name: 'rick and morty', url: buildWikipediaURL('Rick and Morty'), imageURL: '/images/stickers/rick-and-morty.webp', width: 247, height: 321, isDieCut: true },
 	{ name: 'cweed', url: '/works', imageURL: '/images/stickers/cweed.webp', width: 130, height: 171, isDieCut: true },
-	{ name: 'romain gary', url: buildWikipediaURL('Les Racines du ciel', 'fr'), imageURL: '/images/stickers/the-roots-of-heaven.webp', width: 95, height: 156 },
+	{ name: 'romain gary', url: buildWikipediaURL('Les Racines du ciel', 'fr'), imageURL: '/images/stickers/the-roots-of-heaven.webp', width: 95, height: 156, isBookCover: true },
 	{ name: 'thimbleweed park', url: buildWikipediaURL('Thimbleweed Park'), imageURL: '/images/stickers/thimbleweed-park.webp', width: 443, height: 225, isPoster: true },
 	{ name: 'bitgwasoeum', url: 'https://music.apple.com/album/1708433527', imageURL: '/images/stickers/bitgwasoeum-irregular.webp', width: 225, height: 224, isAlbumCover: true },
 	{ name: 'mozilla', url: buildWikipediaURL('Mozilla'), imageURL: '/images/stickers/mozilla.webp', width: 342, height: 99, isDieCut: true },
